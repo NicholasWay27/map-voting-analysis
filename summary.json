@@ -1,0 +1,237 @@
+{
+  "A": {
+    "audit": {
+      "ambiguous_variant": 6,
+      "decisive": 411,
+      "missing": 103,
+      "tie": 69
+    },
+    "counts": {
+      "amerika": [
+        8,
+        11
+      ],
+      "apocalypse": [
+        15,
+        41
+      ],
+      "armada strike": [
+        7,
+        32
+      ],
+      "cartel": [
+        7,
+        39
+      ],
+      "checkmate": [
+        19,
+        30
+      ],
+      "collateral strike": [
+        21,
+        32
+      ],
+      "crossroads strike": [
+        31,
+        40
+      ],
+      "deprogram": [
+        6,
+        20
+      ],
+      "diesel": [
+        30,
+        38
+      ],
+      "drive-in": [
+        15,
+        26
+      ],
+      "echelon": [
+        5,
+        27
+      ],
+      "express": [
+        25,
+        36
+      ],
+      "garrison": [
+        13,
+        33
+      ],
+      "hijacked": [
+        17,
+        30
+      ],
+      "jungle": [
+        2,
+        11
+      ],
+      "miami": [
+        2,
+        23
+      ],
+      "miami strike": [
+        13,
+        37
+      ],
+      "moscow": [
+        20,
+        43
+      ],
+      "nuketown '84": [
+        22,
+        26
+      ],
+      "raid": [
+        22,
+        28
+      ],
+      "rush": [
+        16,
+        28
+      ],
+      "satellite": [
+        11,
+        24
+      ],
+      "slums": [
+        13,
+        21
+      ],
+      "standoff": [
+        23,
+        32
+      ],
+      "the pines": [
+        15,
+        39
+      ],
+      "wmd": [
+        2,
+        10
+      ],
+      "yamantau": [
+        19,
+        41
+      ],
+      "zoo": [
+        12,
+        24
+      ]
+    }
+  },
+  "B": {
+    "audit": {
+      "decisive": 154,
+      "missing": 62,
+      "tie": 34
+    },
+    "counts": {
+      "amerika": [
+        5,
+        10
+      ],
+      "apocalypse": [
+        4,
+        10
+      ],
+      "armada strike": [
+        1,
+        7
+      ],
+      "cartel": [
+        7,
+        13
+      ],
+      "checkmate": [
+        10,
+        16
+      ],
+      "collateral strike": [
+        6,
+        12
+      ],
+      "crossroads strike": [
+        10,
+        12
+      ],
+      "deprogram": [
+        2,
+        13
+      ],
+      "diesel": [
+        8,
+        13
+      ],
+      "drive-in": [
+        7,
+        13
+      ],
+      "echelon": [
+        1,
+        12
+      ],
+      "express": [
+        9,
+        16
+      ],
+      "garrison": [
+        3,
+        12
+      ],
+      "hijacked": [
+        5,
+        9
+      ],
+      "jungle": [
+        1,
+        1
+      ],
+      "miami strike": [
+        7,
+        13
+      ],
+      "moscow": [
+        4,
+        13
+      ],
+      "nuketown '84": [
+        5,
+        6
+      ],
+      "raid": [
+        10,
+        11
+      ],
+      "rush": [
+        6,
+        12
+      ],
+      "satellite": [
+        2,
+        6
+      ],
+      "slums": [
+        10,
+        14
+      ],
+      "standoff": [
+        7,
+        10
+      ],
+      "the pines": [
+        10,
+        19
+      ],
+      "yamantau": [
+        8,
+        20
+      ],
+      "zoo": [
+        6,
+        15
+      ]
+    }
+  }
+}

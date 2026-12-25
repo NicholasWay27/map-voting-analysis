@@ -1,0 +1,266 @@
+{
+  "A": [
+    {
+      "map": "nuketown '84",
+      "selected": 22,
+      "offered": 26,
+      "rate": 0.8462,
+      "wilson95": [
+        0.6647,
+        0.9385
+      ]
+    },
+    {
+      "map": "diesel",
+      "selected": 30,
+      "offered": 38,
+      "rate": 0.7895,
+      "wilson95": [
+        0.6365,
+        0.8893
+      ]
+    },
+    {
+      "map": "raid",
+      "selected": 22,
+      "offered": 28,
+      "rate": 0.7857,
+      "wilson95": [
+        0.6046,
+        0.8979
+      ]
+    },
+    {
+      "map": "crossroads strike",
+      "selected": 31,
+      "offered": 40,
+      "rate": 0.775,
+      "wilson95": [
+        0.625,
+        0.8768
+      ]
+    },
+    {
+      "map": "standoff",
+      "selected": 23,
+      "offered": 32,
+      "rate": 0.7188,
+      "wilson95": [
+        0.5463,
+        0.8444
+      ]
+    },
+    {
+      "map": "express",
+      "selected": 25,
+      "offered": 36,
+      "rate": 0.6944,
+      "wilson95": [
+        0.5314,
+        0.82
+      ]
+    },
+    {
+      "map": "collateral strike",
+      "selected": 21,
+      "offered": 32,
+      "rate": 0.6562,
+      "wilson95": [
+        0.4831,
+        0.7959
+      ]
+    },
+    {
+      "map": "checkmate",
+      "selected": 19,
+      "offered": 30,
+      "rate": 0.6333,
+      "wilson95": [
+        0.4551,
+        0.7813
+      ]
+    },
+    {
+      "map": "slums",
+      "selected": 13,
+      "offered": 21,
+      "rate": 0.619,
+      "wilson95": [
+        0.4088,
+        0.7925
+      ]
+    },
+    {
+      "map": "drive-in",
+      "selected": 15,
+      "offered": 26,
+      "rate": 0.5769,
+      "wilson95": [
+        0.3895,
+        0.7446
+      ]
+    },
+    {
+      "map": "rush",
+      "selected": 16,
+      "offered": 28,
+      "rate": 0.5714,
+      "wilson95": [
+        0.3907,
+        0.7349
+      ]
+    },
+    {
+      "map": "hijacked",
+      "selected": 17,
+      "offered": 30,
+      "rate": 0.5667,
+      "wilson95": [
+        0.392,
+        0.7262
+      ]
+    },
+    {
+      "map": "zoo",
+      "selected": 12,
+      "offered": 24,
+      "rate": 0.5,
+      "wilson95": [
+        0.3143,
+        0.6857
+      ]
+    },
+    {
+      "map": "moscow",
+      "selected": 20,
+      "offered": 43,
+      "rate": 0.4651,
+      "wilson95": [
+        0.3251,
+        0.6108
+      ]
+    },
+    {
+      "map": "yamantau",
+      "selected": 19,
+      "offered": 41,
+      "rate": 0.4634,
+      "wilson95": [
+        0.3206,
+        0.6125
+      ]
+    },
+    {
+      "map": "satellite",
+      "selected": 11,
+      "offered": 24,
+      "rate": 0.4583,
+      "wilson95": [
+        0.2789,
+        0.6493
+      ]
+    },
+    {
+      "map": "garrison",
+      "selected": 13,
+      "offered": 33,
+      "rate": 0.3939,
+      "wilson95": [
+        0.2468,
+        0.5632
+      ]
+    },
+    {
+      "map": "the pines",
+      "selected": 15,
+      "offered": 39,
+      "rate": 0.3846,
+      "wilson95": [
+        0.2489,
+        0.541
+      ]
+    },
+    {
+      "map": "apocalypse",
+      "selected": 15,
+      "offered": 41,
+      "rate": 0.3659,
+      "wilson95": [
+        0.2359,
+        0.5188
+      ]
+    },
+    {
+      "map": "miami strike",
+      "selected": 13,
+      "offered": 37,
+      "rate": 0.3514,
+      "wilson95": [
+        0.2183,
+        0.5124
+      ]
+    },
+    {
+      "map": "deprogram",
+      "selected": 6,
+      "offered": 20,
+      "rate": 0.3,
+      "wilson95": [
+        0.1455,
+        0.519
+      ]
+    },
+    {
+      "map": "armada strike",
+      "selected": 7,
+      "offered": 32,
+      "rate": 0.2188,
+      "wilson95": [
+        0.1102,
+        0.3875
+      ]
+    },
+    {
+      "map": "echelon",
+      "selected": 5,
+      "offered": 27,
+      "rate": 0.1852,
+      "wilson95": [
+        0.0818,
+        0.367
+      ]
+    },
+    {
+      "map": "cartel",
+      "selected": 7,
+      "offered": 39,
+      "rate": 0.1795,
+      "wilson95": [
+        0.0898,
+        0.3267
+      ]
+    },
+    {
+      "map": "miami",
+      "selected": 2,
+      "offered": 23,
+      "rate": 0.087,
+      "wilson95": [
+        0.0242,
+        0.268
+      ]
+    }
+  ],
+  "B": [
+    {
+      "map": "yamantau",
+      "selected": 8,
+      "offered": 20,
+      "rate": 0.4,
+      "wilson95": [
+        0.2188,
+        0.6134
+      ]
+    }
+  ]
+}
