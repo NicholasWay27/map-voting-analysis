@@ -4,6 +4,8 @@ A dashboard that counts selections will favor maps that appear more often. How m
 
 **Crossroads Strike led on volume with 31 selections. Nuketown '84 led on rate with 22 selections in 26 decisive votes.** Both results come from the larger of two course logs. Among the 25 maps offered at least 20 times, these four had the highest rates.
 
+![Top six maps by selection rate with 95% Wilson intervals. The four highest rates have overlapping intervals.](comparison.svg)
+
 | Map | Selections | Offers | Selection rate | 95% Wilson interval |
 |---|---:|---:|---:|---:|
 | Nuketown '84 | 22 | 26 | 84.6% | 66.5–93.9% |

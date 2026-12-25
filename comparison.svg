@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="title">
+<rect width="940" height="470" rx="14" fill="#f5f8fa"/>
+<title id="title">Log A selection rates with 95% Wilson intervals</title>
+<text x="34.0" y="46.0" font-family="Arial,sans-serif" font-size="29" fill="#162f46" font-weight="700" text-anchor="start">The leading maps have overlapping intervals</text>
+<text x="34.0" y="79.0" font-family="Arial,sans-serif" font-size="19" fill="#486175" font-weight="400" text-anchor="start">Log A   /   Six highest selection rates among maps with at least 20 offers</text>
+<line x1="260.0" x2="260.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="260.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">0%</text>
+<line x1="362.0" x2="362.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="362.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">20%</text>
+<line x1="464.0" x2="464.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="464.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">40%</text>
+<line x1="566.0" x2="566.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="566.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">60%</text>
+<line x1="668.0" x2="668.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="668.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">80%</text>
+<line x1="770.0" x2="770.0" y1="144.0" y2="402.0" stroke="#cedae2" stroke-width="1"/>
+<text x="770.0" y="128.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">100%</text>
+<text x="902.0" y="128.0" font-family="Arial,sans-serif" font-size="16" fill="#486175" font-weight="700" text-anchor="end">Picks / offers</text>
+<text x="34.0" y="168.0" font-family="Arial,sans-serif" font-size="19" fill="#006e69" font-weight="700" text-anchor="start">Nuketown &#x27;84</text>
+<line x1="599.0" x2="738.6" y1="162.0" y2="162.0" stroke="#006e69" stroke-width="3"/>
+<line x1="599.0" x2="599.0" y1="156.0" y2="168.0" stroke="#006e69" stroke-width="2"/>
+<line x1="738.6" x2="738.6" y1="156.0" y2="168.0" stroke="#006e69" stroke-width="2"/>
+<circle cx="691.6" cy="162.0" r="8" fill="#006e69" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="168.0" font-family="Arial,sans-serif" font-size="19" fill="#006e69" font-weight="700" text-anchor="end">22 / 26</text>
+<text x="34.0" y="212.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="start">Diesel</text>
+<line x1="584.6" x2="713.5" y1="206.0" y2="206.0" stroke="#162f46" stroke-width="3"/>
+<line x1="584.6" x2="584.6" y1="200.0" y2="212.0" stroke="#162f46" stroke-width="2"/>
+<line x1="713.5" x2="713.5" y1="200.0" y2="212.0" stroke="#162f46" stroke-width="2"/>
+<circle cx="662.6" cy="206.0" r="8" fill="#162f46" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="212.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="end">30 / 38</text>
+<text x="34.0" y="256.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="start">Raid</text>
+<line x1="568.3" x2="717.9" y1="250.0" y2="250.0" stroke="#162f46" stroke-width="3"/>
+<line x1="568.3" x2="568.3" y1="244.0" y2="256.0" stroke="#162f46" stroke-width="2"/>
+<line x1="717.9" x2="717.9" y1="244.0" y2="256.0" stroke="#162f46" stroke-width="2"/>
+<circle cx="660.7" cy="250.0" r="8" fill="#162f46" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="256.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="end">22 / 28</text>
+<text x="34.0" y="300.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="start">Crossroads Strike</text>
+<line x1="578.8" x2="707.2" y1="294.0" y2="294.0" stroke="#162f46" stroke-width="3"/>
+<line x1="578.8" x2="578.8" y1="288.0" y2="300.0" stroke="#162f46" stroke-width="2"/>
+<line x1="707.2" x2="707.2" y1="288.0" y2="300.0" stroke="#162f46" stroke-width="2"/>
+<circle cx="655.2" cy="294.0" r="8" fill="#162f46" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="300.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="end">31 / 40</text>
+<text x="34.0" y="344.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="start">Standoff</text>
+<line x1="538.6" x2="690.6" y1="338.0" y2="338.0" stroke="#162f46" stroke-width="3"/>
+<line x1="538.6" x2="538.6" y1="332.0" y2="344.0" stroke="#162f46" stroke-width="2"/>
+<line x1="690.6" x2="690.6" y1="332.0" y2="344.0" stroke="#162f46" stroke-width="2"/>
+<circle cx="626.6" cy="338.0" r="8" fill="#162f46" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="344.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="end">23 / 32</text>
+<text x="34.0" y="388.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="start">Express</text>
+<line x1="531.0" x2="678.2" y1="382.0" y2="382.0" stroke="#162f46" stroke-width="3"/>
+<line x1="531.0" x2="531.0" y1="376.0" y2="388.0" stroke="#162f46" stroke-width="2"/>
+<line x1="678.2" x2="678.2" y1="376.0" y2="388.0" stroke="#162f46" stroke-width="2"/>
+<circle cx="614.1" cy="382.0" r="8" fill="#162f46" stroke="#fff" stroke-width="2"/>
+<text x="892.0" y="388.0" font-family="Arial,sans-serif" font-size="19" fill="#162f46" font-weight="700" text-anchor="end">25 / 36</text>
+<text x="34.0" y="444.0" font-family="Arial,sans-serif" font-size="18" fill="#486175" font-weight="400" text-anchor="start">Points show observed selection rates. Lines show descriptive 95% Wilson intervals.</text>
+</svg>

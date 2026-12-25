@@ -99,5 +99,7 @@ if __name__ == "__main__":
         logs = json.loads((ROOT / "summary.json").read_text())
     results = report(logs)
     save("results.json", results)
+    from chart import figure
+    (ROOT / "comparison.svg").write_text(figure(results["A"]), encoding="utf8", newline="\n")
     for key, data in logs.items():
         print(key, data["audit"], len(results[key]), results[key][:2])
